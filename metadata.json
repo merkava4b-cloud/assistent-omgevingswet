@@ -1,0 +1,7 @@
+{
+  "name": "Assistent Omgevingswet",
+  "description": "Een spraakgestuurde AI-assistent voor vragen over het Besluit bouwwerken leefomgeving (BBL) en Omgevingsplannen.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
